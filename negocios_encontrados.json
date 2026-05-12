@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Academia Clases Particulares Madrid",
+    "address": "C. de Núñez Morgado, 4, Chamartín, 28036 Madrid, España",
+    "phone": "911 27 80 50",
+    "website": "https://academiacpm.es/",
+    "email": "info@academiacpm.es",
+    "rating": 4.9
+  },
+  {
+    "name": "Connecting Idiomas Clases Particulares por Objetivos",
+    "address": "Rivas Futura. Cita Previa, 28521 Rivas-Vaciamadrid, Madrid, España",
+    "phone": null,
+    "website": "http://connectingidiomas.es/",
+    "email": "hello@connectingidiomas.es",
+    "rating": 4.9
+  },
+  {
+    "name": "American Language Academy",
+    "address": "Pl. del Conde del Valle de Súchil, 17, Chamberí, 28015 Madrid, España",
+    "phone": "914 45 55 11",
+    "website": "https://www.americanlanguage.es/",
+    "email": "ala@americanlanguage.es",
+    "rating": 4.8
+  },
+  {
+    "name": "Blue Parrot School Madrid - Escuela de idiomas",
+    "address": "Pl. de los Reyes Magos, 13, Bajo Derecha, Retiro, 28007 Madrid, España",
+    "phone": "627 29 86 54",
+    "website": "http://www.blueparrotschool.com/",
+    "email": "adriano.fortarezza@blueparrotschool.com",
+    "rating": 4.8
+  },
+  {
+    "name": "Academia Contacto - Spanish Language School in Madrid",
+    "address": "C. de Raimundo Lulio, 7, Chamberí, 28010 Madrid, España",
+    "phone": "913 64 24 54",
+    "website": "http://www.academiacontacto.com/",
+    "email": null,
+    "rating": 4.7
+  }
+]

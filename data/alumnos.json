@@ -1,0 +1,157 @@
+[
+  {
+    "id": 1,
+    "nombre": "Lucía",
+    "apellidos": "García López",
+    "fechaNacimiento": "2008-03-15",
+    "cinturon": "inglés B2",
+    "cuotaMensual": 80,
+    "tutor": {
+      "nombre": "Marta García",
+      "telefono": "612345678"
+    },
+    "estadoPago": "pagado"
+  },
+  {
+    "id": 2,
+    "nombre": "Diego",
+    "apellidos": "Martín Sanz",
+    "fechaNacimiento": "2007-07-22",
+    "cinturon": "matemáticas",
+    "cuotaMensual": 70,
+    "tutor": {
+      "nombre": "Carlos Martín",
+      "telefono": "623456789"
+    },
+    "estadoPago": "pagado"
+  },
+  {
+    "id": 3,
+    "nombre": "Sara",
+    "apellidos": "Ruiz Pérez",
+    "fechaNacimiento": "2010-11-08",
+    "cinturon": "inglés A1",
+    "cuotaMensual": 60,
+    "tutor": {
+      "nombre": "Ana Ruiz",
+      "telefono": "634567890"
+    },
+    "estadoPago": "pendiente",
+    "diasPendiente": 8
+  },
+  {
+    "id": 4,
+    "nombre": "Javier",
+    "apellidos": "Torres Castro",
+    "fechaNacimiento": "1995-04-12",
+    "cinturon": "programación",
+    "cuotaMensual": 90,
+    "tutor": null,
+    "estadoPago": "pagado"
+  },
+  {
+    "id": 5,
+    "nombre": "Marina",
+    "apellidos": "Gómez Vega",
+    "fechaNacimiento": "2009-09-30",
+    "cinturon": "inglés B2",
+    "cuotaMensual": 80,
+    "tutor": {
+      "nombre": "Elena Gómez",
+      "telefono": "645678901"
+    },
+    "estadoPago": "pendiente",
+    "diasPendiente": 11
+  },
+  {
+    "id": 6,
+    "nombre": "Andrés",
+    "apellidos": "López Mora",
+    "fechaNacimiento": "2006-02-18",
+    "cinturon": "matemáticas",
+    "cuotaMensual": 70,
+    "tutor": {
+      "nombre": "Pablo López",
+      "telefono": "656789012"
+    },
+    "estadoPago": "pagado"
+  },
+  {
+    "id": 7,
+    "nombre": "Carmen",
+    "apellidos": "Vega Blanco",
+    "fechaNacimiento": "2011-05-25",
+    "cinturon": "inglés A1",
+    "cuotaMensual": 60,
+    "tutor": {
+      "nombre": "María Vega",
+      "telefono": "667890123"
+    },
+    "estadoPago": "pendiente",
+    "diasPendiente": 12
+  },
+  {
+    "id": 8,
+    "nombre": "Hugo",
+    "apellidos": "Ramírez Gil",
+    "fechaNacimiento": "2008-12-03",
+    "cinturon": "inglés C1",
+    "cuotaMensual": 95,
+    "tutor": {
+      "nombre": "Jorge Ramírez",
+      "telefono": "678901234"
+    },
+    "estadoPago": "pagado"
+  },
+  {
+    "id": 9,
+    "nombre": "Valentina",
+    "apellidos": "Navarro Sanz",
+    "fechaNacimiento": "2009-08-14",
+    "cinturon": "inglés B2",
+    "cuotaMensual": 80,
+    "tutor": {
+      "nombre": "Laura Navarro",
+      "telefono": "689012345"
+    },
+    "estadoPago": "pendiente",
+    "diasPendiente": 5
+  },
+  {
+    "id": 10,
+    "nombre": "Marcos",
+    "apellidos": "Fernández Ramos",
+    "fechaNacimiento": "1998-01-20",
+    "cinturon": "programación",
+    "cuotaMensual": 90,
+    "tutor": null,
+    "estadoPago": "pagado"
+  },
+  {
+    "id": 11,
+    "nombre": "Paula",
+    "apellidos": "Ortega Vidal",
+    "fechaNacimiento": "2007-06-11",
+    "cinturon": "matemáticas",
+    "cuotaMensual": 70,
+    "tutor": {
+      "nombre": "Antonio Ortega",
+      "telefono": "601234567"
+    },
+    "estadoPago": "pendiente",
+    "diasPendiente": 3
+  },
+  {
+    "id": 12,
+    "nombre": "Sofía",
+    "apellidos": "Moreno Herrera",
+    "fechaNacimiento": "2010-10-07",
+    "cinturon": "inglés B2",
+    "cuotaMensual": 80,
+    "tutor": {
+      "nombre": "Isabel Moreno",
+      "telefono": "612345670"
+    },
+    "estadoPago": "pagado"
+  }
+]
